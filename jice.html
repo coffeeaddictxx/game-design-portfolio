@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JICE // Anna Lukanina</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="site-nav-outer">
+  <nav class="site-nav">
+    <a href="index.html" class="logo">anna.lukanina</a>
+    <div class="nav-links">
+      <a href="index.html#projects" class="active">Projects</a>
+      <a href="systems.html">Systems</a>
+      <a href="gdds.html">GDDs</a>
+      <a href="resume.html">Resume</a>
+    </div>
+    <div class="lang">
+      <a href="jice.html" class="active" aria-current="true">EN</a>
+      <a href="ru/jice.html">RU</a>
+    </div>
+  </nav>
+</div>
+
+<!-- HERO -->
+<header id="top" class="wrap" style="padding-top: 48px; padding-bottom: 24px;">
+  <a href="index.html#projects" class="back-link">
+    <svg width="28" height="18" viewBox="0 0 28 18" aria-hidden="true"><path d="M26 10 C 18 4, 10 14, 3 9 M8 3 L3 9 L9 14" fill="none" stroke="#4A4657" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>back to all projects
+  </a>
+  <div class="split" style="margin-top: 28px;">
+    <div class="main stack" style="gap: 22px;">
+      <div class="tags">
+        <span class="tag bg-hl" style="--r: -2deg;">Unreal Engine 5</span>
+        <span class="tag bg-coral" style="--r: 1.5deg;">Platformer</span>
+        <span class="tag bg-cyan" style="--r: -1deg;">Action / Shooter</span>
+      </div>
+      <div class="title-box-wrap">
+        <div class="title-box" style="padding: 14px 34px 10px;">
+          <h1 style="font-size: clamp(64px, 9vw, 120px);">JICE</h1>
+        </div>
+        <span class="sticker bg-cyan" style="--r: 4deg; right: -40px;">solo · 2023–2025</span>
+      </div>
+      <p class="lede" style="margin-top: 14px;">JICE is a fast-paced first-person <b>platformer</b> set in a ruined candy factory, blending sugary visuals with a sci-fi space station aesthetic and a cast of quirky robots. I built it almost entirely solo in <b>Unreal Engine 5</b>, covering gameplay systems, level design, 3D modeling, VFX and sound design from concept through playable demo.</p>
+    </div>
+    <div class="side polaroid" style="--r: 2.5deg;">
+      <span class="tape top cyan"></span>
+      <img src="media/jice_key_art.png" alt="JICE key art: a pink sci-fi gun among floating pastel platforms">
+      <span class="caption">sugar, robots and a lot of momentum</span>
+    </div>
+  </div>
+</header>
+
+<!-- DESIGN CHALLENGE -->
+<section class="wrap" style="padding-top: 40px; padding-bottom: 40px;">
+  <div class="sticky yellow" style="max-width: 880px; margin: 0 auto; padding: 36px 40px 32px; --r: -0.6deg;">
+    <span class="tape coral" style="top: -15px; left: 40px; width: 100px; --r: -5deg;"></span>
+    <h2 style="font-size: 30px;">The design challenge: movement</h2>
+    <p style="font-size: 17px;">Drawing on genre references like Ghostrunner, Mirror's Edge and Titanfall 2, I needed players to feel free and fluid with their abilities while still making each use feel like a meaningful decision, balancing momentum against resource tension.</p>
+    <p class="hand-note">What I'm most proud of: one developer across every discipline, and the game still holds together as a coherent, intentional experience.</p>
+  </div>
+</section>
+
+<!-- VIDEOS -->
+<section class="wrap" style="padding-top: 32px; padding-bottom: 24px;">
+  <div class="pair" style="gap: 28px;">
+    <div class="polaroid tight" style="--r: -1deg; box-shadow: 5px 5px 0 var(--ink);">
+      <div class="video"><iframe src="https://www.youtube.com/embed/6CkA2bBNOp8?si=xayXH2MUOIKqoZiU" title="JICE gameplay video 1" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+    </div>
+    <div class="polaroid tight" style="--r: 1deg; box-shadow: 5px 5px 0 var(--ink);">
+      <div class="video"><iframe src="https://www.youtube.com/embed/ZSFQpEHOgNY?si=VxNwNqO6w4JXt0LA" title="JICE gameplay video 2" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+    </div>
+  </div>
+</section>
+
+<!-- JUMP -->
+<div class="wrap jump" style="padding-top: 32px;">
+  <span class="hand" style="font-size: 24px; color: var(--note); margin-right: 6px;">jump to:</span>
+  <a href="#blueprints">Blueprints</a>
+  <a href="#levels" style="border-radius: 10px 255px 10px 225px / 225px 10px 255px 10px;">Level design</a>
+  <a href="#niagara">Niagara effects</a>
+</div>
+
+<!-- BLUEPRINTS -->
+<section id="blueprints" class="wrap stack" style="padding-top: 64px; padding-bottom: 24px; gap: 44px;">
+  <div class="section-head">
+    <h2 class="h2">Blueprints</h2>
+    <p class="sub">problem first, then the tool I built for it</p>
+  </div>
+
+  <article class="sheet compact entry">
+    <div class="entry-head"><span class="label-sticker bg-hl" style="--r: -4deg; font-size: 18px;">01</span><h3>Dynamic Spline Mesh</h3></div>
+    <div class="pair">
+      <img src="media/blueprints_spline_2.gif" alt="Spline mesh tool spawning meshes along a curve" class="shot zoomable" loading="lazy">
+      <img src="media/blueprints_spline_1.PNG" alt="Blueprint graph for the spline mesh tool" class="shot zoomable" loading="lazy">
+    </div>
+    <p class="body-text">I needed a way to quickly place similar objects (corridors, vines, or just repeated clutter) without doing it by hand. This Blueprint takes any number of meshes and spawns them along a curved line.</p>
+  </article>
+
+  <article class="sheet compact alt entry">
+    <div class="entry-head"><span class="label-sticker bg-cyan" style="--r: 3deg; font-size: 18px;">02</span><h3>Robot Behaviour Tree</h3></div>
+    <div class="pair">
+      <div class="video"><iframe src="https://www.youtube.com/embed/bzUcqlDStxo?si=NJ4tlpj1dYQDsWMJ" title="JICE robot enemies in action" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+      <img src="media/blueprints_robots.PNG" alt="Behaviour Tree graph shared by the robot enemies" class="shot zoomable" loading="lazy">
+    </div>
+    <p class="body-text">Enemies that feel meaningfully different from each other, without rebuilding their AI from scratch each time. A shared Behaviour Tree handles universal logic (idling, reacting to damage, chasing, attacking), with a modular branch swapped out per enemy type to give each one unique behaviour.</p>
+    <div class="margin-note">+ a "determination" stat: weak robots give up the chase quickly, tough ones stay on your tail. Difficulty scales through personality, not just raw stats.</div>
+  </article>
+
+  <article class="sheet compact entry">
+    <div class="entry-head"><span class="label-sticker bg-coral" style="--r: -3deg; font-size: 18px;">03</span><h3>Satisfying Sliding Mechanic</h3></div>
+    <div class="pair">
+      <img src="media/blueprints_rebound_1.gif" alt="Sliding into an enemy turns into a rebound" class="shot zoomable" loading="lazy">
+      <img src="media/blueprints_rebound_2.PNG" alt="Blueprint graph for the slide rebound" class="shot zoomable" loading="lazy">
+    </div>
+    <p class="body-text">The standard slide in this genre is already fun, so I gave it more weight: if the player collides with an enemy mid-slide, it turns into a rebound, a much more stylish way to deal with robots.</p>
+  </article>
+
+  <article class="sheet compact alt entry">
+    <div class="entry-head"><span class="label-sticker bg-lime" style="--r: 4deg; font-size: 18px;">04</span><h3>Variable Environment</h3></div>
+    <div class="pair">
+      <img src="media/blueprints_interfaces_1.gif" alt="Terminals assembling from different meshes" class="shot zoomable" loading="lazy">
+      <img src="media/blueprints_interfaces_2.PNG" alt="Blueprint graph that assembles terminals procedurally" class="shot zoomable" loading="lazy">
+    </div>
+    <p class="body-text">One NPC talks to the player only through screens and terminals scattered around the environment (think GLaDOS, but friendlier). Each interface had to feel distinct without me hand-placing every monitor across multiple levels, so I built a Blueprint that assembles a configurable set of meshes (cameras, monitors, control panels) procedurally. Every terminal looks a little different, with no extra manual work.</p>
+  </article>
+</section>
+
+<!-- LEVEL DESIGN -->
+<section id="levels" class="wrap stack" style="padding-top: 64px; padding-bottom: 24px; gap: 44px;">
+  <div class="section-head">
+    <h2 class="h2">Level Design</h2>
+    <p class="sub">greybox first, always</p>
+  </div>
+
+  <article class="sheet compact entry">
+    <h3 class="px" style="font-size: 28px;">Intro: Tutorial Zone</h3>
+    <div class="pair">
+      <div class="shot-wrap">
+        <img src="media/level_tutorial_1.gif" alt="Greybox walkthrough of the tutorial zone" class="shot zoomable" loading="lazy">
+        <span class="sticker bg-card" style="--r: -3deg;">greybox</span>
+      </div>
+      <div class="shot-wrap">
+        <img src="media/level_tutorial_2.png" alt="Finished tutorial zone in JICE" class="shot zoomable" loading="lazy">
+        <span class="sticker bg-hl" style="--r: 3deg;">final</span>
+      </div>
+    </div>
+    <p class="body-text">The tutorial zone gives the player obstacles that encourage free exploration of the movement abilities. Placeholder text on the in-game screens is later replaced with control explanations.</p>
+  </article>
+
+  <article class="sheet compact alt entry">
+    <h3 class="px" style="font-size: 28px;">Blockouts: Arena and Atrium</h3>
+    <div class="pair">
+      <img src="media/level_greybox_1.png" alt="Arena blockout" class="shot zoomable" loading="lazy">
+      <img src="media/level_greybox_2.png" alt="Atrium blockout" class="shot zoomable" loading="lazy">
+    </div>
+    <p class="body-text">Every level started as a simple blockout to outline player paths, groups of objects and important landmarks.</p>
+  </article>
+</section>
+
+<!-- NIAGARA -->
+<section id="niagara" class="wrap" style="padding-top: 64px; padding-bottom: 24px;">
+  <div class="section-head" style="margin-bottom: 40px;">
+    <h2 class="h2">Niagara Effects</h2>
+    <p class="sub">cartoonish on purpose</p>
+  </div>
+  <div class="grid-2">
+    <article class="polaroid fx-card" style="--r: -1deg; box-shadow: 5px 5px 0 var(--ink);">
+      <img src="media/jice_niagara_1.gif" alt="Energy vat effect" class="zoomable" loading="lazy">
+      <h3>Energy Vat</h3>
+      <p>Shows in the tutorial why the player's energy keeps restoring. It had to be bright and memorable, so it layers multiple effects inside a single Niagara instance.</p>
+    </article>
+    <article class="polaroid fx-card" style="--r: 1.2deg; box-shadow: 5px 5px 0 var(--ink);">
+      <img src="media/jice_niagara_2.gif" alt="Spilled coffee attack effect" class="zoomable" loading="lazy">
+      <h3>Spilled Coffee</h3>
+      <p>A stream of coffee, one robot's attack. Flat textures plus small meshes made the cartoonish look easy to hit.</p>
+    </article>
+    <article class="polaroid fx-card" style="--r: 0.8deg; box-shadow: 5px 5px 0 var(--ink);">
+      <img src="media/jice_niagara_3.gif" alt="Sparkling wire whip effect" class="zoomable" loading="lazy">
+      <h3>Wire</h3>
+      <p>Part of one of the player's weapons: a sparkling wire with whip-like mechanics, built as a string of meshes that collides with the environment.</p>
+    </article>
+    <article class="polaroid fx-card" style="--r: -1.3deg; box-shadow: 5px 5px 0 var(--ink);">
+      <img src="media/jice_niagara_4.gif" alt="Flat muzzle flash effect" class="zoomable" loading="lazy">
+      <h3>Muzzle Flash</h3>
+      <p>A flat texture instead of a standard burst, to keep the whole game's look cartoonish.</p>
+    </article>
+  </div>
+</section>
+
+<!-- PAGER -->
+<div class="wrap pager">
+  <a href="index.html#projects" class="btn alt">← All projects</a>
+  <a href="nervewrought.html" class="btn btn-primary">Next: Nervewrought →</a>
+</div>
+
+<footer class="site-footer">
+  <svg class="wave" viewBox="0 0 1200 18" preserveAspectRatio="none" aria-hidden="true"><path d="M0 9 Q 25 1 50 9 T 100 9 T 150 9 T 200 9 T 250 9 T 300 9 T 350 9 T 400 9 T 450 9 T 500 9 T 550 9 T 600 9 T 650 9 T 700 9 T 750 9 T 800 9 T 850 9 T 900 9 T 950 9 T 1000 9 T 1050 9 T 1100 9 T 1150 9 T 1200 9" fill="none" stroke="#1D1B24" stroke-width="2.5" vector-effect="non-scaling-stroke"/></svg>
+  <div class="footer-inner">
+    <div class="stack" style="gap: 2px;">
+      <span class="px" style="font-size: 20px;">anna.lukanina</span>
+      <span class="small">© 2026 Anna Lukanina · game designer</span>
+    </div>
+    <div class="row" style="gap: 12px;">
+      <a href="mailto:lukaninaanna3@gmail.com" class="round-link" aria-label="Email"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3z M3 7l9 6 9-6" fill="none" stroke="#1D1B24" stroke-width="1.9" stroke-linejoin="round"/></svg></a>
+      <a href="https://sunnray.itch.io/" class="round-link b2" aria-label="itch.io page"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12a4 4 0 0 1 4 4v2a3 3 0 0 1-5.2 2L15 14H9l-1.8 2A3 3 0 0 1 2 14v-2a4 4 0 0 1 4-4z M7 10v4 M5 12h4" fill="none" stroke="#1D1B24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="16" cy="11" r="1.2" fill="#1D1B24"/><circle cx="18.5" cy="13.2" r="1.2" fill="#1D1B24"/></svg></a>
+    </div>
+  </div>
+</footer>
+
+<div class="lightbox-overlay" id="lightbox"><img id="lightbox-img" src="" alt=""></div>
+<script>
+  (function () {
+    var overlay = document.getElementById('lightbox');
+    var lbImg = document.getElementById('lightbox-img');
+    document.querySelectorAll('img.zoomable').forEach(function (img) {
+      img.addEventListener('click', function () {
+        lbImg.src = img.src;
+        lbImg.alt = img.alt;
+        overlay.classList.add('open');
+      });
+    });
+    overlay.addEventListener('click', function () { overlay.classList.remove('open'); });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') overlay.classList.remove('open');
+    });
+  })();
+</script>
+
+</body>
+</html>

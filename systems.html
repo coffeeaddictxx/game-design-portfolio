@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Systems &amp; Balance // Anna Lukanina</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="site-nav-outer">
+  <nav class="site-nav">
+    <a href="index.html" class="logo">anna.lukanina</a>
+    <div class="nav-links">
+      <a href="index.html#projects">Projects</a>
+      <a href="systems.html" class="active" aria-current="page">Systems</a>
+      <a href="gdds.html">GDDs</a>
+      <a href="resume.html">Resume</a>
+    </div>
+    <div class="lang">
+      <a href="systems.html" class="active" aria-current="true">EN</a>
+      <a href="ru/systems.html">RU</a>
+    </div>
+  </nav>
+</div>
+
+<!-- HEADER -->
+<header id="top" class="wrap row" style="padding-top: 72px; padding-bottom: 24px; align-items: flex-end; justify-content: space-between; gap: 24px;">
+  <div class="stack" style="gap: 12px; max-width: 640px;">
+    <span class="label-sticker bg-hl" style="--r: -3deg;">CORE SKILL</span>
+    <h1 class="page-title">Systems &amp; <span class="hl">Balance</span></h1>
+    <p class="muted" style="font-size: 18px; line-height: 1.6;">Balance tables, economy models and data-driven design work from various projects.</p>
+  </div>
+  <svg width="150" height="110" viewBox="0 0 150 110" aria-hidden="true">
+    <path d="M8 100 L8 10 M8 100 L142 100" fill="none" stroke="#1D1B24" stroke-width="2.5" stroke-linecap="round"/>
+    <path d="M14 88 C 40 84, 52 60, 72 58 S 108 30, 136 18" fill="none" stroke="#E2603D" stroke-width="3" stroke-linecap="round"/>
+    <path d="M14 92 C 44 90, 70 80, 96 66 S 124 52, 136 48" fill="none" stroke="#1D1B24" stroke-width="2" stroke-dasharray="5 5" stroke-linecap="round"/>
+    <circle cx="72" cy="58" r="4" fill="#FFD84A" stroke="#1D1B24" stroke-width="2"/>
+  </svg>
+</header>
+
+<!-- ENTRY 1 -->
+<section class="wrap" style="padding-top: 48px; padding-bottom: 24px;">
+  <article class="sheet stack" style="gap: 32px;">
+    <div class="split" style="gap: 36px 44px;">
+      <div class="main polaroid tight flat" style="flex-basis: 420px; --r: -1.5deg;">
+        <span class="tape tl yellow"></span>
+        <span class="tape br yellow"></span>
+        <img src="media/balance_1.PNG" alt="Excel config tool used for Cooking Craze balancing" class="natural zoomable">
+      </div>
+      <div class="side stack" style="flex-basis: 380px; gap: 14px;">
+        <span class="tag bg-cyan" style="align-self: flex-start; --r: -1.5deg;">F2P Casual Game · Balance</span>
+        <h2 class="px" style="font-size: clamp(34px, 3.6vw, 46px); line-height: 1.05;">Automated Config Creation</h2>
+        <p class="body-text">As a balance designer on <b>Cooking Craze</b>, a live F2P casual time-management game, I balanced <b>LiveOps events</b> and static levels across a large, variable-heavy config system. Manual editing was slow and error-prone at scale, so I built an Excel tool with embedded scripts to streamline the workflow for me and the rest of the balance team.</p>
+        <p class="hand" style="font-size: 25px; color: var(--note);">config prep went from days to hours</p>
+      </div>
+    </div>
+    <div class="row" style="gap: 22px;">
+      <div class="note yellow step-note" style="--r: -1deg;">
+        <span class="num">1</span>
+        <span class="t">Config creation</span>
+        <span class="d">Generate new config files from scratch in multiple formats used by the game.</span>
+      </div>
+      <div class="note cyan fold-r step-note" style="--r: 0.8deg;">
+        <span class="num">2</span>
+        <span class="t">Config editing</span>
+        <span class="d">Import an existing config and change values directly in the spreadsheet.</span>
+      </div>
+      <div class="note coral step-note" style="--r: -0.6deg;">
+        <span class="num">3</span>
+        <span class="t">Analytics-driven balancing</span>
+        <span class="d">Import player analytics and adjust config variables to hit target metrics. If a level targets a 90% win rate but analytics show 80%, the script applies predefined logic to ease it.</span>
+      </div>
+    </div>
+  </article>
+</section>
+
+<!-- ENTRY 2 -->
+<section class="wrap" style="padding-top: 56px; padding-bottom: 24px;">
+  <article class="sheet alt stack" style="gap: 28px;">
+    <div class="stack" style="gap: 12px;">
+      <span class="tag bg-lime" style="align-self: flex-start; --r: 1.5deg;">Casual Clicker Prototype · Progression</span>
+      <h2 class="px" style="font-size: clamp(34px, 3.6vw, 46px); line-height: 1.05;">Crafting Progression</h2>
+    </div>
+    <div class="polaroid tight flat" style="--r: 0.4deg;">
+      <span class="tape top lime" style="width: 120px; margin-left: -60px; --r: -2deg;"></span>
+      <img src="media/balance_2.PNG" alt="Fragment of the materials progression table: items, sources, buildings, ingredients, craft time and cost in player-days" class="natural zoomable">
+    </div>
+    <p class="body-text" style="max-width: 880px;">A fragment of the materials progression table for a mobile clicker/craft game. Each entry maps an item to its source type, crafting building, ingredients and craft time, plus a real-time cost in player-days. The full document served as a design spec: it formalized the rough initial concept and gave a base for building the full player progression.</p>
+  </article>
+</section>
+
+<!-- PAGER -->
+<div class="wrap pager">
+  <a href="index.html#projects" class="btn alt">← Projects</a>
+  <a href="gdds.html" class="btn btn-primary">Next: GDDs →</a>
+</div>
+
+<footer class="site-footer">
+  <svg class="wave" viewBox="0 0 1200 18" preserveAspectRatio="none" aria-hidden="true"><path d="M0 9 Q 25 1 50 9 T 100 9 T 150 9 T 200 9 T 250 9 T 300 9 T 350 9 T 400 9 T 450 9 T 500 9 T 550 9 T 600 9 T 650 9 T 700 9 T 750 9 T 800 9 T 850 9 T 900 9 T 950 9 T 1000 9 T 1050 9 T 1100 9 T 1150 9 T 1200 9" fill="none" stroke="#1D1B24" stroke-width="2.5" vector-effect="non-scaling-stroke"/></svg>
+  <div class="footer-inner">
+    <div class="stack" style="gap: 2px;">
+      <span class="px" style="font-size: 20px;">anna.lukanina</span>
+      <span class="small">© 2026 Anna Lukanina · game designer</span>
+    </div>
+    <div class="row" style="gap: 12px;">
+      <a href="mailto:lukaninaanna3@gmail.com" class="round-link" aria-label="Email"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3z M3 7l9 6 9-6" fill="none" stroke="#1D1B24" stroke-width="1.9" stroke-linejoin="round"/></svg></a>
+      <a href="https://sunnray.itch.io/" class="round-link b2" aria-label="itch.io page"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12a4 4 0 0 1 4 4v2a3 3 0 0 1-5.2 2L15 14H9l-1.8 2A3 3 0 0 1 2 14v-2a4 4 0 0 1 4-4z M7 10v4 M5 12h4" fill="none" stroke="#1D1B24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="16" cy="11" r="1.2" fill="#1D1B24"/><circle cx="18.5" cy="13.2" r="1.2" fill="#1D1B24"/></svg></a>
+    </div>
+  </div>
+</footer>
+
+<div class="lightbox-overlay" id="lightbox"><img id="lightbox-img" src="" alt=""></div>
+<script>
+  (function () {
+    var overlay = document.getElementById('lightbox');
+    var lbImg = document.getElementById('lightbox-img');
+    document.querySelectorAll('img.zoomable').forEach(function (img) {
+      img.addEventListener('click', function () {
+        lbImg.src = img.src;
+        lbImg.alt = img.alt;
+        overlay.classList.add('open');
+      });
+    });
+    overlay.addEventListener('click', function () { overlay.classList.remove('open'); });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') overlay.classList.remove('open');
+    });
+  })();
+</script>
+
+</body>
+</html>
