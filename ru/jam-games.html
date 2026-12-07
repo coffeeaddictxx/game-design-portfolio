@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Джемовые игры // Анна Луканина</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+<div class="site-nav-outer">
+  <nav class="site-nav">
+    <a href="index.html" class="logo">anna.lukanina</a>
+    <div class="nav-links">
+      <a href="index.html#projects" class="active">Проекты</a>
+      <a href="systems.html">Системы</a>
+      <a href="gdds.html">GDD</a>
+      <a href="resume.html">Резюме</a>
+    </div>
+    <div class="lang">
+      <a href="../jam-games.html">EN</a>
+      <a href="jam-games.html" class="active" aria-current="true">RU</a>
+    </div>
+  </nav>
+</div>
+
+<!-- HEADER -->
+<header id="top" class="wrap stack" style="padding-top: 48px; padding-bottom: 16px; align-items: center; text-align: center; gap: 14px;">
+  <a href="index.html#projects" class="back-link" style="align-self: flex-start;">
+    <svg width="28" height="18" viewBox="0 0 28 18" aria-hidden="true"><path d="M26 10 C 18 4, 10 14, 3 9 M8 3 L3 9 L9 14" fill="none" stroke="#4A4657" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>вернуться ко всем проектам
+  </a>
+  <div class="row" style="align-items: center; justify-content: center; gap: 16px; margin-top: 24px;">
+    <svg width="52" height="46" viewBox="0 0 34 30" aria-hidden="true"><path d="M9 3h16v4h4v4h3v16H2V11h3V7h4z" fill="#FFB59C" stroke="#1D1B24" stroke-width="2"/><rect x="10" y="14" width="4" height="6" fill="#1D1B24"/><rect x="20" y="14" width="4" height="6" fill="#1D1B24"/></svg>
+    <h1 class="page-title">Джемовые <span class="hl">игры</span></h1>
+  </div>
+  <p class="hand" style="max-width: 560px; font-size: 27px; font-weight: 500; line-height: 1.25; color: var(--muted);">Быстрые прототипы, сделанные под давлением времени. Каждая научила меня тому, чего не дали долгие проекты.</p>
+</header>
+
+<!-- ENTRIES -->
+<section class="wrap stack" style="padding-top: 48px; padding-bottom: 24px; gap: 96px;">
+
+  <!-- GREY MILK -->
+  <article id="jam1" class="jam-entry split top" style="gap: 40px 56px;">
+    <div class="main polaroid" style="flex-basis: 460px; --r: -2deg;">
+      <span class="tape top yellow"></span>
+      <img src="../media/jam_1.png" alt="GREY MILK: серая кошка в надувном круге плывёт над вафельным пейзажем" class="pixelated zoomable">
+      <span class="caption">кошка на роликовых коньках</span>
+    </div>
+    <div class="side stack" style="flex-basis: 400px; gap: 14px;">
+      <div class="tags" style="align-items: center; gap: 10px;">
+        <span class="label-sticker bg-ink" style="--r: -2deg;">48Ч · LUDUM DARE · 2020</span>
+        <span class="tag bg-hl">2D-платформер</span>
+        <span class="tag bg-cyan">GameMaker</span>
+      </div>
+      <h2>GREY MILK</h2>
+      <p class="theme">тема: «Stuck in a loop»</p>
+      <p class="body-text">Соло-работа, собранная за 48 часов в GameMaker. Ключевая механика: кошка на роликовых коньках, чья скорость напрямую определяет урон от столкновений, — поэтому главная задача управлять инерцией. Диалоги идут параллельно платформингу, а выбор ответов влияет на здоровье игрока и открывает альтернативные концовки.</p>
+      <div class="note coral fold-r" style="--r: 0.8deg;">
+        <div class="note-label">ЧТО НЕ СРАБОТАЛО</div>
+        <div class="note-text">Клавиатура для движения плюс клики мышью для диалогов — одновременно. На практике эта схема управления оказалась неуклюжее, чем задумывалось.</div>
+      </div>
+      <a href="https://sunnray.itch.io/grey-milk" class="btn btn-ink small" style="align-self: flex-start; margin-top: 6px;">Играть на itch.io →</a>
+    </div>
+  </article>
+
+  <!-- COPPEROUTE -->
+  <article id="jam2" class="jam-entry split top reverse" style="gap: 40px 56px;">
+    <div class="main polaroid" style="flex-basis: 460px; --r: 2deg;">
+      <span class="tape top cyan" style="--r: 4deg;"></span>
+      <img src="../media/jam_2.png" alt="Copperoute: сеть из узлов-пауков и светлячков между двумя глазами монстра" class="pixelated zoomable">
+      <span class="caption">накорми обоих монстров</span>
+    </div>
+    <div class="side stack" style="flex-basis: 400px; gap: 14px;">
+      <div class="tags" style="align-items: center; gap: 10px;">
+        <span class="label-sticker bg-ink" style="--r: 2deg;">72Ч · LUDUM DARE · 2020</span>
+        <span class="tag bg-coral">Головоломка</span>
+        <span class="tag bg-cyan">GameMaker</span>
+      </div>
+      <h2>Copperoute</h2>
+      <p class="theme">тема: «Keep it alive»</p>
+      <p class="body-text">Соло-головоломка за 72 часа. Два монстра делят запас еды, и вы направляете его между ними, строя сеть узлов: пауки с четырьмя слотами соединения и светлячки всего с двумя.</p>
+      <div class="note yellow" style="--r: -0.8deg;">
+        <div class="note-label">КЛЮЧЕВОЕ ДИЗАЙН-РЕШЕНИЕ</div>
+        <div class="note-text">У светлячков меньше слотов, зато они фильтруют ненужную еду — каждая расстановка это компромисс.</div>
+      </div>
+      <a href="https://sunnray.itch.io/copperoute" class="btn btn-ink small alt" style="align-self: flex-start; margin-top: 6px;">Играть на itch.io →</a>
+    </div>
+  </article>
+
+  <!-- GHOSTS -->
+  <article id="jam3" class="jam-entry split top" style="gap: 40px 56px;">
+    <div class="main polaroid" style="flex-basis: 460px; --r: -1.5deg;">
+      <span class="tape top coral" style="--r: -3deg;"></span>
+      <img src="../media/jam_3.png" alt="Ghosts: маленькие фигурки с цветными воспоминаниями на серой улице рядом с гигантской кошкой" class="pixelated zoomable">
+      <span class="caption">а перекусить найдётся?</span>
+    </div>
+    <div class="side stack" style="flex-basis: 400px; gap: 14px;">
+      <div class="tags" style="align-items: center; gap: 10px;">
+        <span class="label-sticker bg-ink" style="--r: -2deg;">48Ч · LUDUM DARE · 2019</span>
+        <span class="tag bg-hl">2D-платформер</span>
+        <span class="tag bg-cyan">GameMaker</span>
+      </div>
+      <h2>Ghosts</h2>
+      <p class="theme">тема: «Your life is currency»</p>
+      <p class="body-text">Собрана соло за 48 часов: платформер о призраке, крадущем воспоминания, — так что валюта здесь немного зловещая. Игрок кликает по цветным пятнам над NPC, чтобы собирать их воспоминания: цвет кодирует эмоциональную окраску и ценность в очках.</p>
+      <div class="note yellow" style="--r: -0.6deg;">
+        <div class="note-label">КЛЮЧЕВОЕ ДИЗАЙН-РЕШЕНИЕ</div>
+        <div class="note-text">Мир почти полностью лишён красок, кроме воспоминаний — так визуал делает тематическую работу без нагрузки на UI.</div>
+      </div>
+      <div class="note coral fold-r" style="--r: 0.8deg;">
+        <div class="note-label">ЕСЛИ БЫ БЫЛО БОЛЬШЕ ВРЕМЕНИ</div>
+        <div class="note-text">Отрицательные воспоминания могли бы давать более интересные компромиссы, а не работать просто как штраф.</div>
+      </div>
+      <a href="https://sunnray.itch.io/ghosts" class="btn btn-ink small" style="align-self: flex-start; margin-top: 6px;">Играть на itch.io →</a>
+    </div>
+  </article>
+</section>
+
+<!-- PAGER -->
+<div class="wrap pager" style="padding-top: 72px;">
+  <a href="nervewrought.html" class="btn alt">← Назад: Nervewrought</a>
+  <a href="index.html#projects" class="btn btn-primary">Все проекты →</a>
+</div>
+
+<footer class="site-footer">
+  <svg class="wave" viewBox="0 0 1200 18" preserveAspectRatio="none" aria-hidden="true"><path d="M0 9 Q 25 1 50 9 T 100 9 T 150 9 T 200 9 T 250 9 T 300 9 T 350 9 T 400 9 T 450 9 T 500 9 T 550 9 T 600 9 T 650 9 T 700 9 T 750 9 T 800 9 T 850 9 T 900 9 T 950 9 T 1000 9 T 1050 9 T 1100 9 T 1150 9 T 1200 9" fill="none" stroke="#1D1B24" stroke-width="2.5" vector-effect="non-scaling-stroke"/></svg>
+  <div class="footer-inner">
+    <div class="stack" style="gap: 2px;">
+      <span class="px" style="font-size: 20px;">anna.lukanina</span>
+      <span class="small">© 2026 Анна Луканина · геймдизайнер</span>
+    </div>
+    <div class="row" style="gap: 12px;">
+      <a href="mailto:lukaninaanna3@gmail.com" class="round-link" aria-label="Email"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3z M3 7l9 6 9-6" fill="none" stroke="#1D1B24" stroke-width="1.9" stroke-linejoin="round"/></svg></a>
+      <a href="https://sunnray.itch.io/" class="round-link b2" aria-label="Страница на itch.io"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12a4 4 0 0 1 4 4v2a3 3 0 0 1-5.2 2L15 14H9l-1.8 2A3 3 0 0 1 2 14v-2a4 4 0 0 1 4-4z M7 10v4 M5 12h4" fill="none" stroke="#1D1B24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="16" cy="11" r="1.2" fill="#1D1B24"/><circle cx="18.5" cy="13.2" r="1.2" fill="#1D1B24"/></svg></a>
+    </div>
+  </div>
+</footer>
+
+<div class="lightbox-overlay" id="lightbox"><img id="lightbox-img" src="" alt=""></div>
+<script>
+  (function () {
+    var overlay = document.getElementById('lightbox');
+    var lbImg = document.getElementById('lightbox-img');
+    document.querySelectorAll('img.zoomable').forEach(function (img) {
+      img.addEventListener('click', function () {
+        lbImg.src = img.src;
+        lbImg.alt = img.alt;
+        overlay.classList.add('open');
+      });
+    });
+    overlay.addEventListener('click', function () { overlay.classList.remove('open'); });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') overlay.classList.remove('open');
+    });
+  })();
+</script>
+
+</body>
+</html>

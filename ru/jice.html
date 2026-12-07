@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JICE // Анна Луканина</title>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+<div class="site-nav-outer">
+  <nav class="site-nav">
+    <a href="index.html" class="logo">anna.lukanina</a>
+    <div class="nav-links">
+      <a href="index.html#projects" class="active">Проекты</a>
+      <a href="systems.html">Системы</a>
+      <a href="gdds.html">GDD</a>
+      <a href="resume.html">Резюме</a>
+    </div>
+    <div class="lang">
+      <a href="../jice.html">EN</a>
+      <a href="jice.html" class="active" aria-current="true">RU</a>
+    </div>
+  </nav>
+</div>
+
+<!-- HERO -->
+<header id="top" class="wrap" style="padding-top: 48px; padding-bottom: 24px;">
+  <a href="index.html#projects" class="back-link">
+    <svg width="28" height="18" viewBox="0 0 28 18" aria-hidden="true"><path d="M26 10 C 18 4, 10 14, 3 9 M8 3 L3 9 L9 14" fill="none" stroke="#4A4657" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>вернуться ко всем проектам
+  </a>
+  <div class="split" style="margin-top: 28px;">
+    <div class="main stack" style="gap: 22px;">
+      <div class="tags">
+        <span class="tag bg-hl" style="--r: -2deg;">Unreal Engine 5</span>
+        <span class="tag bg-coral" style="--r: 1.5deg;">Платформер</span>
+        <span class="tag bg-cyan" style="--r: -1deg;">Экшен / Шутер</span>
+      </div>
+      <div class="title-box-wrap">
+        <div class="title-box" style="padding: 14px 34px 10px;">
+          <h1 style="font-size: clamp(64px, 9vw, 120px);">JICE</h1>
+        </div>
+        <span class="sticker bg-cyan" style="--r: 4deg; right: -40px;">соло · 2023–2025</span>
+      </div>
+      <p class="lede" style="margin-top: 14px;">JICE — динамичный <b>платформер</b> от первого лица в разрушенной кондитерской фабрике: сахарная визуальная эстетика смешивается со стилистикой космической станции и странными роботами. Я сделала его почти полностью соло в <b>Unreal Engine 5</b>: системы геймплея, дизайн уровней, 3D-моделирование, VFX и саунд-дизайн — от концепта до играбельного демо.</p>
+    </div>
+    <div class="side polaroid" style="--r: 2.5deg;">
+      <span class="tape top cyan"></span>
+      <img src="../media/jice_key_art.png" alt="Ключевая иллюстрация JICE: розовый sci-fi пистолет среди парящих пастельных платформ">
+      <span class="caption">сахар, роботы и много инерции</span>
+    </div>
+  </div>
+</header>
+
+<!-- DESIGN CHALLENGE -->
+<section class="wrap" style="padding-top: 40px; padding-bottom: 40px;">
+  <div class="sticky yellow" style="max-width: 880px; margin: 0 auto; padding: 36px 40px 32px; --r: -0.6deg;">
+    <span class="tape coral" style="top: -15px; left: 40px; width: 100px; --r: -5deg;"></span>
+    <h2 style="font-size: 30px;">Дизайн-задача: перемещение</h2>
+    <p style="font-size: 17px;">Опираясь на референсы жанра — Ghostrunner, Mirror's Edge и Titanfall 2, — мне нужно было, чтобы игроки чувствовали свободу и скорость, но при этом каждое применение способностей ощущалось осмысленным решением: баланс между инерцией и напряжением.</p>
+    <p class="hand-note">Чем я горжусь больше всего: один разработчик во всех дисциплинах — и при этом игра остаётся цельным, продуманным опытом.</p>
+  </div>
+</section>
+
+<!-- VIDEOS -->
+<section class="wrap" style="padding-top: 32px; padding-bottom: 24px;">
+  <div class="pair" style="gap: 28px;">
+    <div class="polaroid tight" style="--r: -1deg; box-shadow: 5px 5px 0 var(--ink);">
+      <div class="video"><iframe src="https://www.youtube.com/embed/6CkA2bBNOp8?si=xayXH2MUOIKqoZiU" title="Видео геймплея JICE 1" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+    </div>
+    <div class="polaroid tight" style="--r: 1deg; box-shadow: 5px 5px 0 var(--ink);">
+      <div class="video"><iframe src="https://www.youtube.com/embed/ZSFQpEHOgNY?si=VxNwNqO6w4JXt0LA" title="Видео геймплея JICE 2" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+    </div>
+  </div>
+</section>
+
+<!-- JUMP -->
+<div class="wrap jump" style="padding-top: 32px;">
+  <span class="hand" style="font-size: 24px; color: var(--note); margin-right: 6px;">перейти к:</span>
+  <a href="#blueprints">Blueprints</a>
+  <a href="#levels" style="border-radius: 10px 255px 10px 225px / 225px 10px 255px 10px;">Дизайн уровней</a>
+  <a href="#niagara">Эффекты Niagara</a>
+</div>
+
+<!-- BLUEPRINTS -->
+<section id="blueprints" class="wrap stack" style="padding-top: 64px; padding-bottom: 24px; gap: 44px;">
+  <div class="section-head">
+    <h2 class="h2">Blueprints</h2>
+    <p class="sub">сначала проблема, потом инструмент её решения</p>
+  </div>
+
+  <article class="sheet compact entry">
+    <div class="entry-head"><span class="label-sticker bg-hl" style="--r: -4deg; font-size: 18px;">01</span><h3>Dynamic Spline Mesh</h3></div>
+    <div class="pair">
+      <img src="../media/blueprints_spline_2.gif" alt="Инструмент сплайн-меша расставляет меши вдоль кривой" class="shot zoomable" loading="lazy">
+      <img src="../media/blueprints_spline_1.PNG" alt="Граф Blueprint инструмента сплайн-меша" class="shot zoomable" loading="lazy">
+    </div>
+    <p class="body-text">Мне нужен был способ быстро расставлять похожие объекты (коридоры, лианы или просто повторяющийся декор), не делая это вручную. Этот Blueprint принимает любое количество мешей и расставляет их вдоль изогнутой линии.</p>
+  </article>
+
+  <article class="sheet compact alt entry">
+    <div class="entry-head"><span class="label-sticker bg-cyan" style="--r: 3deg; font-size: 18px;">02</span><h3>Robot Behaviour Tree</h3></div>
+    <div class="pair">
+      <div class="video"><iframe src="https://www.youtube.com/embed/bzUcqlDStxo?si=NJ4tlpj1dYQDsWMJ" title="Роботы-враги JICE в действии" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+      <img src="../media/blueprints_robots.PNG" alt="Граф дерева поведения, общий для роботов-врагов" class="shot zoomable" loading="lazy">
+    </div>
+    <p class="body-text">Враги, которые ощутимо отличаются друг от друга, без полной пересборки их AI каждый раз. Общее дерево поведения ведёт универсальную логику (ожидание, реакция на урон, преследование, атака), а модульная ветвь подменяется под каждый тип врага, давая ему уникальное поведение.</p>
+    <div class="margin-note">+ характеристика «упорство»: слабые роботы быстро бросают погоню, сильные идут по пятам. Сложность растёт через характер, а не только через сухие цифры.</div>
+  </article>
+
+  <article class="sheet compact entry">
+    <div class="entry-head"><span class="label-sticker bg-coral" style="--r: -3deg; font-size: 18px;">03</span><h3>Механика скольжения, которая ощущается правильно</h3></div>
+    <div class="pair">
+      <img src="../media/blueprints_rebound_1.gif" alt="Скольжение во врага превращается в отскок" class="shot zoomable" loading="lazy">
+      <img src="../media/blueprints_rebound_2.PNG" alt="Граф Blueprint отскока от скольжения" class="shot zoomable" loading="lazy">
+    </div>
+    <p class="body-text">Стандартное скольжение в этом жанре и так весёлое, но я добавила ему дополнительный вес: если игрок сталкивается с врагом во время скольжения, это превращается в отскок — куда более стильный способ разобраться с роботами.</p>
+  </article>
+
+  <article class="sheet compact alt entry">
+    <div class="entry-head"><span class="label-sticker bg-lime" style="--r: 4deg; font-size: 18px;">04</span><h3>Вариативное окружение</h3></div>
+    <div class="pair">
+      <img src="../media/blueprints_interfaces_1.gif" alt="Терминалы, собираемые из разных мешей" class="shot zoomable" loading="lazy">
+      <img src="../media/blueprints_interfaces_2.PNG" alt="Граф Blueprint, процедурно собирающий терминалы" class="shot zoomable" loading="lazy">
+    </div>
+    <p class="body-text">Один NPC общается с игроком только через экраны и терминалы, расставленные по окружению (представьте GLaDOS, только добрее). Каждый интерфейс должен был ощущаться уникальным, но я не хотела размещать каждый монитор вручную на нескольких уровнях, поэтому собрала Blueprint, который процедурно компонует набор мешей (камеры, мониторы, панели управления). Каждый терминал выглядит чуть по-другому — без лишней ручной работы.</p>
+  </article>
+</section>
+
+<!-- LEVEL DESIGN -->
+<section id="levels" class="wrap stack" style="padding-top: 64px; padding-bottom: 24px; gap: 44px;">
+  <div class="section-head">
+    <h2 class="h2">Дизайн уровней</h2>
+    <p class="sub">сначала всегда greybox</p>
+  </div>
+
+  <article class="sheet compact entry">
+    <h3 class="px" style="font-size: 28px;">Вступление: обучающая зона</h3>
+    <div class="pair">
+      <div class="shot-wrap">
+        <img src="../media/level_tutorial_1.gif" alt="Обход обучающей зоны в greybox" class="shot zoomable" loading="lazy">
+        <span class="sticker bg-card" style="--r: -3deg;">greybox</span>
+      </div>
+      <div class="shot-wrap">
+        <img src="../media/level_tutorial_2.png" alt="Готовая обучающая зона в JICE" class="shot zoomable" loading="lazy">
+        <span class="sticker bg-hl" style="--r: 3deg;">финал</span>
+      </div>
+    </div>
+    <p class="body-text">Обучающая зона даёт игроку препятствия, которые поощряют свободное исследование способностей перемещения. Заглушки текста на внутриигровых экранах позже заменяются объяснениями управления.</p>
+  </article>
+
+  <article class="sheet compact alt entry">
+    <h3 class="px" style="font-size: 28px;">Блокауты: арена и атриум</h3>
+    <div class="pair">
+      <img src="../media/level_greybox_1.png" alt="Блокаут арены" class="shot zoomable" loading="lazy">
+      <img src="../media/level_greybox_2.png" alt="Блокаут атриума" class="shot zoomable" loading="lazy">
+    </div>
+    <p class="body-text">Каждый уровень начинался с простого блокаута, чтобы наметить маршруты игрока, группы объектов и важные ориентиры.</p>
+  </article>
+</section>
+
+<!-- NIAGARA -->
+<section id="niagara" class="wrap" style="padding-top: 64px; padding-bottom: 24px;">
+  <div class="section-head" style="margin-bottom: 40px;">
+    <h2 class="h2">Эффекты Niagara</h2>
+    <p class="sub">намеренно мультяшные</p>
+  </div>
+  <div class="grid-2">
+    <article class="polaroid fx-card" style="--r: -1deg; box-shadow: 5px 5px 0 var(--ink);">
+      <img src="../media/jice_niagara_1.gif" alt="Эффект энергетической ёмкости" class="zoomable" loading="lazy">
+      <h3>Энергетическая ёмкость</h3>
+      <p>Показывает в обучении, почему энергия игрока постоянно восстанавливается. Нужно было ярко и запоминающееся, поэтому эффект наслаивает несколько эффектов внутри одного экземпляра Niagara.</p>
+    </article>
+    <article class="polaroid fx-card" style="--r: 1.2deg; box-shadow: 5px 5px 0 var(--ink);">
+      <img src="../media/jice_niagara_2.gif" alt="Эффект атаки пролитым кофе" class="zoomable" loading="lazy">
+      <h3>Пролитый кофе</h3>
+      <p>Струя кофе — атака одного из роботов. Плоские текстуры плюс мелкие меши дали мультяшный вид без лишних усилий.</p>
+    </article>
+    <article class="polaroid fx-card" style="--r: 0.8deg; box-shadow: 5px 5px 0 var(--ink);">
+      <img src="../media/jice_niagara_3.gif" alt="Эффект искрящегося провода-плети" class="zoomable" loading="lazy">
+      <h3>Провод</h3>
+      <p>Часть одного из оружий игрока: искрящийся провод с механикой плети, собранный из цепочки мешей и сталкивающийся с окружением.</p>
+    </article>
+    <article class="polaroid fx-card" style="--r: -1.3deg; box-shadow: 5px 5px 0 var(--ink);">
+      <img src="../media/jice_niagara_4.gif" alt="Плоский эффект вспышки выстрела" class="zoomable" loading="lazy">
+      <h3>Вспышка выстрела</h3>
+      <p>Плоская текстура вместо стандартной вспышки — чтобы весь облик игры оставался стилизованным.</p>
+    </article>
+  </div>
+</section>
+
+<!-- PAGER -->
+<div class="wrap pager">
+  <a href="index.html#projects" class="btn alt">← Все проекты</a>
+  <a href="nervewrought.html" class="btn btn-primary">Далее: Nervewrought →</a>
+</div>
+
+<footer class="site-footer">
+  <svg class="wave" viewBox="0 0 1200 18" preserveAspectRatio="none" aria-hidden="true"><path d="M0 9 Q 25 1 50 9 T 100 9 T 150 9 T 200 9 T 250 9 T 300 9 T 350 9 T 400 9 T 450 9 T 500 9 T 550 9 T 600 9 T 650 9 T 700 9 T 750 9 T 800 9 T 850 9 T 900 9 T 950 9 T 1000 9 T 1050 9 T 1100 9 T 1150 9 T 1200 9" fill="none" stroke="#1D1B24" stroke-width="2.5" vector-effect="non-scaling-stroke"/></svg>
+  <div class="footer-inner">
+    <div class="stack" style="gap: 2px;">
+      <span class="px" style="font-size: 20px;">anna.lukanina</span>
+      <span class="small">© 2026 Анна Луканина · геймдизайнер</span>
+    </div>
+    <div class="row" style="gap: 12px;">
+      <a href="mailto:lukaninaanna3@gmail.com" class="round-link" aria-label="Email"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3z M3 7l9 6 9-6" fill="none" stroke="#1D1B24" stroke-width="1.9" stroke-linejoin="round"/></svg></a>
+      <a href="https://sunnray.itch.io/" class="round-link b2" aria-label="Страница на itch.io"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12a4 4 0 0 1 4 4v2a3 3 0 0 1-5.2 2L15 14H9l-1.8 2A3 3 0 0 1 2 14v-2a4 4 0 0 1 4-4z M7 10v4 M5 12h4" fill="none" stroke="#1D1B24" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="16" cy="11" r="1.2" fill="#1D1B24"/><circle cx="18.5" cy="13.2" r="1.2" fill="#1D1B24"/></svg></a>
+    </div>
+  </div>
+</footer>
+
+<div class="lightbox-overlay" id="lightbox"><img id="lightbox-img" src="" alt=""></div>
+<script>
+  (function () {
+    var overlay = document.getElementById('lightbox');
+    var lbImg = document.getElementById('lightbox-img');
+    document.querySelectorAll('img.zoomable').forEach(function (img) {
+      img.addEventListener('click', function () {
+        lbImg.src = img.src;
+        lbImg.alt = img.alt;
+        overlay.classList.add('open');
+      });
+    });
+    overlay.addEventListener('click', function () { overlay.classList.remove('open'); });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') overlay.classList.remove('open');
+    });
+  })();
+</script>
+
+</body>
+</html>
