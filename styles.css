@@ -1,9 +1,9 @@
 /* ═══════════════════════════════════════════════════
    PORTFOLIO — Sketchbook theme
-   Fonts: Pixelify Sans (headings) · Caveat (handwritten notes) · Nunito (body)
+   Fonts: Press Start 2P (pixel text) · Caveat (handwritten notes) · Nunito (body)
 ═══════════════════════════════════════════════════ */
 
-@import url('https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400;600;700&family=Caveat:wght@500;700&family=Nunito:wght@400;600;700;800;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Caveat:wght@500;700&family=Nunito:wght@400;600;700;800;900&display=swap');
 
 /* ── Tokens ── */
 :root {
@@ -34,7 +34,7 @@
   --blob1: 50% 45% 52% 48% / 48% 52% 46% 50%;
   --blob2: 48% 52% 46% 50% / 50% 45% 52% 48%;
 
-  --font-px:   'Pixelify Sans', monospace;
+  --font-px:   'Press Start 2P', monospace;
   --font-hand: 'Caveat', cursive;
   --font-body: 'Nunito', system-ui, sans-serif;
 }
@@ -60,8 +60,12 @@ a:hover { color: #C2462A; }
 h1, h2, h3, p, ul { margin: 0; }
 b { color: var(--ink); }
 
+/* Press Start 2P is monospaced: every character is 1em wide, so a 0.6 scale
+   keeps the same line lengths as the previous proportional pixel font. Its cap
+   height is also 1em, which keeps the visual size close. The extra leading
+   keeps pixel strokes and wrapped titles clear. */
 /* ── Type helpers ── */
-.px   { font-family: var(--font-px); font-weight: 700; }
+.px   { font-family: var(--font-px); font-weight: 400; }
 .hand { font-family: var(--font-hand); font-weight: 700; }
 .muted { color: var(--muted); }
 .hl {
@@ -110,14 +114,14 @@ b { color: var(--ink); }
   border-radius: 255px 12px 225px 12px / 12px 225px 12px 255px;
   box-shadow: 4px 4px 0 var(--ink);
 }
-.logo { font-family: var(--font-px); font-weight: 700; font-size: 21px; letter-spacing: 0.02em; text-decoration: none; }
+.logo { font-family: var(--font-px); font-weight: 400; font-size: 12.6px; letter-spacing: 0.02em; text-decoration: none; }
 .nav-links { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 26px; font-weight: 800; font-size: 15px; }
 .nav-links a { text-decoration: none; padding: 2px 6px; }
 .nav-links a.active {
   background-image: linear-gradient(100deg, transparent 3%, var(--hl) 4%, var(--hl) 95%, transparent 96%);
   background-repeat: no-repeat; background-size: 100% 46%; background-position: 0 88%;
 }
-.lang { display: flex; gap: 6px; font-family: var(--font-px); font-size: 14px; font-weight: 600; }
+.lang { display: flex; gap: 6px; font-family: var(--font-px); font-size: 8.4px; font-weight: 400; }
 .lang a {
   text-decoration: none; padding: 5px 11px;
   background: var(--card); border: 2px solid var(--ink);
@@ -174,8 +178,9 @@ b { color: var(--ink); }
 }
 .label-sticker {
   display: inline-block; align-self: flex-start; padding: 2px 10px;
-  font-family: var(--font-px); font-weight: 700; font-size: 14px; letter-spacing: 0.08em;
+  font-family: var(--font-px); font-weight: 400; font-size: 8.4px; letter-spacing: 0.08em;
   border: 2px solid var(--ink); transform: rotate(var(--r, 0deg));
+  line-height: 1.5;
 }
 .chip {
   display: inline-block; padding: 2px 9px;
@@ -267,7 +272,7 @@ b { color: var(--ink); }
 .sticky.yellow { background: var(--sticky-yellow); }
 .sticky.cyan   { background: var(--sticky-cyan); }
 .sticky.coral  { background: var(--sticky-coral); }
-.sticky h2 { font-family: var(--font-px); font-size: 28px; margin-bottom: 12px; line-height: 1.15; }
+.sticky h2 { font-family: var(--font-px); font-size: 16.8px; margin-bottom: 12px; line-height: 1.5; }
 .sticky p  { font-size: 16.5px; line-height: 1.7; color: #2E2B36; }
 .sticky .hand-note { margin-top: 14px; font-family: var(--font-hand); font-size: 25px; font-weight: 700; line-height: 1.25; color: var(--ink); }
 .note {
@@ -275,7 +280,7 @@ b { color: var(--ink); }
   transform: rotate(var(--r, 0deg));
 }
 .note.fold-r { border-radius: 4px 4px 22px 4px; }
-.note .note-label { font-family: var(--font-px); font-size: 14px; font-weight: 700; letter-spacing: 0.08em; margin-bottom: 4px; }
+.note .note-label { font-family: var(--font-px); font-size: 8.4px; font-weight: 400; letter-spacing: 0.08em; margin-bottom: 4px; }
 .note .note-text { font-family: var(--font-hand); font-size: 23px; font-weight: 700; line-height: 1.22; }
 .note.yellow { background: var(--sticky-yellow); }
 .note.cyan   { background: var(--sticky-cyan); }
@@ -284,9 +289,9 @@ b { color: var(--ink); }
 /* ── Section headings ── */
 .section-head { padding-left: 16px; border-left: 5px solid var(--hl); }
 .section-head.center { padding-left: 0; border-left: 0; text-align: center; }
-.h2 { font-family: var(--font-px); font-weight: 700; font-size: clamp(34px, 4vw, 48px); line-height: 1.1; }
+.h2 { font-family: var(--font-px); font-weight: 400; font-size: clamp(20.4px, 2.4vw, 28.8px); line-height: 1.5; }
 .sub { margin-top: 2px; font-family: var(--font-hand); font-size: 24px; color: var(--note); }
-.page-title { font-family: var(--font-px); font-weight: 700; font-size: clamp(48px, 6vw, 80px); line-height: 1; }
+.page-title { font-family: var(--font-px); font-weight: 400; font-size: clamp(28.8px, 3.6vw, 48px); line-height: 1.5; }
 
 /* ── Checklist ── */
 .checklist {
@@ -300,8 +305,9 @@ b { color: var(--ink); }
 /* ── Folder tabs (project sheets) ── */
 .folder-tab {
   position: relative; top: 2.5px; display: inline-block; padding: 8px 18px;
-  font-family: var(--font-px); font-size: 14px; font-weight: 700; letter-spacing: 0.1em;
+  font-family: var(--font-px); font-size: 8.4px; font-weight: 400; letter-spacing: 0.1em;
   border: 2.5px solid var(--ink); border-bottom: none; border-radius: 12px 14px 0 0;
+  line-height: 1.5;
 }
 .tab-row { display: flex; padding: 0 28px; }
 .tab-row.right { justify-content: flex-end; }
@@ -313,7 +319,7 @@ b { color: var(--ink); }
   border: 3px solid var(--ink); border-radius: var(--sk1);
   box-shadow: 6px 6px 0 var(--ink); transform: rotate(var(--r, -1.5deg));
 }
-.name-box h1 { font-family: var(--font-px); font-weight: 700; font-size: clamp(52px, 7.2vw, 104px); line-height: 0.92; letter-spacing: 0.01em; }
+.name-box h1 { font-family: var(--font-px); font-weight: 400; font-size: clamp(31.2px, 4.32vw, 62.4px); line-height: 1.5; letter-spacing: 0.01em; }
 .name-box-wrap .sticker.s1 { position: absolute; top: -16px; left: 22px; }
 .name-box-wrap .sticker.s2 { position: absolute; bottom: -18px; right: -14px; }
 .hero-tagline { margin-top: 18px; font-size: clamp(26px, 3vw, 36px); font-weight: 900; line-height: 1.2; max-width: 600px; }
@@ -333,12 +339,12 @@ b { color: var(--ink); }
   border: 3px solid var(--ink); border-radius: var(--sk1);
   box-shadow: 6px 6px 0 var(--ink); transform: rotate(var(--r, -1.5deg));
 }
-.title-box h1 { font-family: var(--font-px); font-weight: 700; line-height: 1; overflow-wrap: anywhere; }
+.title-box h1 { font-family: var(--font-px); font-weight: 400; line-height: 1.5; overflow-wrap: anywhere; }
 .title-box-wrap .sticker { position: absolute; bottom: -16px; right: -18px; }
 
 /* ── Home: what I design ── */
 .skill-card { position: relative; padding: 26px 24px 22px; display: flex; flex-direction: column; gap: 12px; }
-.skill-card h3 { font-family: var(--font-px); font-size: 24px; margin-top: 4px; }
+.skill-card h3 { font-family: var(--font-px); font-size: 14.4px; margin-top: 4px; }
 .skill-card p { font-size: 15.5px; line-height: 1.6; color: var(--muted); }
 .skill-card .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; padding-top: 6px; }
 .skill-card .corner { position: absolute; top: -14px; right: 18px; font-size: 13px; }
@@ -356,14 +362,14 @@ b { color: var(--ink); }
   padding: 14px 14px 18px; text-decoration: none; color: var(--ink);
 }
 .jam-card img { aspect-ratio: 16 / 10; }
-.jam-card .px { font-size: 24px; margin-top: 6px; }
+.jam-card .px { font-size: 14.4px; margin-top: 6px; }
 .jam-card .hand { font-size: 21px; line-height: 1.2; color: var(--muted); }
 .jam-card:hover { color: var(--ink); }
 
 /* ── Home: link cards ── */
 .link-card { display: flex; gap: 18px; align-items: flex-start; padding: 24px; text-decoration: none; color: var(--ink); }
 .link-card:hover { color: var(--ink); }
-.link-card .title { font-family: var(--font-px); font-size: 22px; font-weight: 700; }
+.link-card .title { font-family: var(--font-px); font-size: 13.2px; font-weight: 400; }
 .link-card .desc { font-size: 15px; line-height: 1.55; color: var(--muted); }
 .link-card .go { font-weight: 900; font-size: 13px; letter-spacing: 0.06em; text-transform: uppercase; text-decoration: underline; text-underline-offset: 4px; }
 
@@ -375,7 +381,7 @@ b { color: var(--ink); }
   border-radius: var(--sk1); box-shadow: 8px 8px 0 var(--ink);
   transform: rotate(var(--r, -0.8deg));
 }
-.cta-box h2 { font-family: var(--font-px); font-size: clamp(32px, 4.4vw, 52px); line-height: 1.08; }
+.cta-box h2 { font-family: var(--font-px); font-size: clamp(19.2px, 2.64vw, 31.2px); line-height: 1.5; }
 .cta-box p { margin: 18px auto 30px; max-width: 460px; font-family: var(--font-hand); font-size: 26px; line-height: 1.25; color: var(--muted); }
 
 /* ── Pager ── */
@@ -396,7 +402,7 @@ b { color: var(--ink); }
 /* ── Project pages ── */
 .entry { display: flex; flex-direction: column; gap: 20px; }
 .entry-head { display: flex; align-items: center; gap: 14px; }
-.entry-head h3 { font-family: var(--font-px); font-size: 28px; line-height: 1.15; }
+.entry-head h3 { font-family: var(--font-px); font-size: 16.8px; line-height: 1.5; }
 .margin-note {
   align-self: flex-start; max-width: 640px; padding: 14px 18px;
   background: var(--sticky-cyan); border: 2px solid var(--ink);
@@ -410,20 +416,20 @@ b { color: var(--ink); }
   border-radius: 255px 10px 225px 10px / 10px 225px 10px 255px; box-shadow: 3px 3px 0 var(--ink);
 }
 .fx-card { padding: 14px 14px 20px; display: flex; flex-direction: column; gap: 10px; }
-.fx-card h3 { font-family: var(--font-px); font-size: 24px; margin-top: 6px; }
+.fx-card h3 { font-family: var(--font-px); font-size: 14.4px; margin-top: 6px; }
 .fx-card p { font-size: 15.5px; line-height: 1.6; color: var(--muted); }
 .shot-text { display: flex; flex-direction: column; gap: 10px; flex: 1 1 300px; min-width: 0; }
-.shot-text h3 { font-family: var(--font-px); font-size: 32px; }
+.shot-text h3 { font-family: var(--font-px); font-size: 19.2px; }
 .shot-frame { flex: 1.4 1 480px; min-width: 0; }
 
 /* ── Jam games page ── */
 .jam-entry { scroll-margin-top: 24px; }
-.jam-entry h2 { font-family: var(--font-px); font-size: clamp(40px, 4.4vw, 56px); line-height: 1; margin-top: 4px; }
+.jam-entry h2 { font-family: var(--font-px); font-size: clamp(24px, 2.64vw, 33.6px); line-height: 1.5; margin-top: 4px; }
 .jam-entry .theme { font-family: var(--font-hand); font-size: 25px; font-weight: 700; color: var(--note); }
 
 /* ── Systems page ── */
 .step-note { flex: 1 1 260px; min-width: 0; padding: 20px 20px 18px; display: flex; flex-direction: column; gap: 8px; }
-.step-note .num { font-family: var(--font-px); font-size: 30px; font-weight: 700; line-height: 1; }
+.step-note .num { font-family: var(--font-px); font-size: 18px; font-weight: 400; line-height: 1.5; }
 .step-note .t { font-weight: 900; font-size: 17px; }
 .step-note .d { font-size: 15px; line-height: 1.55; color: #2E2B36; font-family: var(--font-body); font-weight: 400; }
 
@@ -448,15 +454,15 @@ b { color: var(--ink); }
   display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 6px;
   border: 2.5px solid var(--ink); border-radius: 4px 14px 4px 4px; transform: rotate(var(--r, -3deg));
 }
-.doc-badge .big { font-family: var(--font-px); font-weight: 700; font-size: 30px; line-height: 1; }
+.doc-badge .big { font-family: var(--font-px); font-weight: 400; font-size: 18px; line-height: 1.5; }
 .doc-badge .small { font-weight: 800; font-size: 12px; letter-spacing: 0.08em; }
 .doc-info { flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 10px; }
-.doc-info h2 { font-family: var(--font-px); font-size: 34px; line-height: 1.05; }
+.doc-info h2 { font-family: var(--font-px); font-size: 20.4px; line-height: 1.5; }
 .doc-info p { font-size: 16px; line-height: 1.65; color: var(--muted); }
 
 /* ── Resume page ── */
 .stat-note { flex: 1 1 280px; min-width: 0; padding: 24px 24px 20px; display: flex; flex-direction: column; gap: 8px; }
-.stat-note .big { font-family: var(--font-px); font-size: 46px; font-weight: 700; line-height: 1; }
+.stat-note .big { font-family: var(--font-px); font-size: 27.6px; font-weight: 400; line-height: 1.5; }
 .stat-note .d { font-size: 15px; line-height: 1.5; color: #2E2B36; }
 .timeline { position: relative; padding-left: 36px; display: flex; flex-direction: column; gap: 28px; }
 .timeline::before {
@@ -469,7 +475,7 @@ b { color: var(--ink); }
 .job .when { margin-top: 4px; font-family: var(--font-hand); font-size: 22px; font-weight: 700; color: var(--note); }
 .job .sub-entry { padding-top: 12px; border-top: 2px dashed var(--dots); display: flex; flex-direction: column; gap: 6px; }
 .job .sub-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px; }
-.job .sub-title { font-family: var(--font-px); font-size: 20px; font-weight: 700; }
+.job .sub-title { font-family: var(--font-px); font-size: 12px; font-weight: 400; }
 .job p { font-size: 15.5px; line-height: 1.6; color: var(--muted); }
 .skills-card { position: relative; padding: 26px 24px; background: var(--card); border: 2.5px solid var(--ink); box-shadow: 5px 5px 0 var(--ink); display: flex; flex-direction: column; gap: 22px; transform: rotate(var(--r, 0.6deg)); }
 .skill-group { display: flex; flex-direction: column; gap: 10px; }
@@ -497,6 +503,9 @@ b { color: var(--ink); }
 
 /* ── Small screens ── */
 @media (max-width: 640px) {
+  .name-box { padding-left: 22px; padding-right: 22px; }
+  .name-box h1 { font-size: clamp(24px, 8vw, 31.2px); }
+  .title-box { padding-left: 20px; padding-right: 20px; }
   .sheet { padding: 22px; }
   .sticky { padding: 26px 22px 22px; }
   .doc { padding: 26px 22px; }
